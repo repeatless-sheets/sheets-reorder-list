@@ -63,7 +63,7 @@ If nothing is at or below its reorder point, the sheet says **Nothing to reorder
 - making the list again does not add items you have already ordered
 - checks for unknown or duplicate item codes before anything is changed
 
-It is a paid template (one-time payment). The store link will be added here when it opens.
+It is a paid template ($15, one-time payment): **[Get Stock & Reorder Tracker](https://buy.polar.sh/polar_cl_7RRy0kaLlL7QhVMCWNAwH5rYEaTdS4xTnq25b4Rs2Uo)**. Checkout and tax are handled by Polar.
 
 ## Check it yourself
 
